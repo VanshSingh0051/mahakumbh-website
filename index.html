@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maha Kumbh Project</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"> 
+</head>
+<body>
+    <section class="header">
+        
+        <nav class="patelcontainer">
+            <a href="index.html"><img src="images/mahalogo.png"></a>
+            <div class="nav-links"><h4 class="logo-name">महाकुंभ-2027</h4></div>
+            <div class="nav-links" id="navLinks">  
+                <i class="fa fa-close" onclick="hideMenu()"></i>
+                <ul>
+                    
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="history.html">HISTORY</a></li>
+                    <li><a href="travel.html">TRAVEL & STAY</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+            
+
+        </nav>
+
+        <video autoplay loop muted plays-inline class="maha-video">
+            <source src="images/MahaKumbh2025-Teaser-Video.mp4" type="video/mp4">
+        </video>
+
+        
+        
+        <div class="text-box">
+            <h2>Maha Kumbh <br> Mela <span class="terx-2025">2027</span></h2>
+            <p class="home-paira">Welcome to the 2027 Maha Kumbh Mela,world's largest congregation of people!<br>us in this grand spiritual gathering to experience the vibrant culture, devotion,and unity.</p>
+            <a  href="https://kumbh.gov.in/en/introduction" class="hero-btn" id="hero424">Visit Us to Know More</a>
+        </div>
+
+    </section>
+  
+  
+<!----JavaScript ---->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+        navLinks.style.right = "0";
+    }
+
+    function hideMenu() {
+        navLinks.style.right = "-200px";
+    }
+</script> 
+<script src="chatbot.js"></script>
+<script src="weather.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maha Kumbh Project</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"> 
+</head>
+<body>
+    <section class="sub-header">
+        <nav class="patelcontainer">
+            <a href="index.html"><img src="images/mahalogo.png"></a>
+            <div class="nav-links"><h4 class="logo-name">महाकुंभ-2027</h4></div>
+            <div class="nav-links" id="navLinks">  
+                <i class="fa fa-close" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="history.html">HISTORY</a></li>
+                    <li><a href="travel.html">TRAVEL & STAY</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+           <h1>Travel & Stay</h1>      
+    </section>
+    
+    
+
+
+
+<!---------- travel & stay ---------->
+    
+<section class="facility">
+    <h2>How to Reach</h2>
+        <div class="row">
+            <div class="facility-col">
+                <img src="images/train.png">
+                <h3>Train</h3>
+                <p>Prayagraj city is well connected to all major Cities in India via the Indian Railways network. There are 8 Railway Stations in and around Prayagraj as listed below Prayagraj Junction (PYJ).</p>
+                <a href="https://www.irctc.co.in/nget/train-search" class="hero-btn red-btn2">Book your ticket</a>
+            </div>
+            <div class="facility-col">
+                <img src="images/flights1.png">
+                <h3>Flights</h3>
+                <p>Prayagraj Airport is located in Bamrauli at a distance of 13 km from the city. It is well-connected to the various cities across India, ensuring a smooth journey such as Delhi, Mumbai, Bangalore. </p>
+                <a href="https://www.air.irctc.co.in/" class="hero-btn red-btn2">Book your ticket</a>
+            </div>
+            <div class="facility-col">
+                <img src="images/Buses.png">
+                <h3>Bus</h3>
+                <p>Prayagraj city is well connected to the National and State Highway network for transportation via road. State run buses are available from many major destinations across the country.</p>
+                <a href="https://upsrtc.up.gov.in/" class="hero-btn red-btn2">Book your ticket</a>
+            </div>
+        </div>
+</section><br>
+
+<!-------- map images ---------->
+<br>
+<br>
+<section class="map">
+    <h6>Map view of major stations in Prayagraj</h6><br>
+    <br>
+    <div class="map-image">
+
+        <img src="images/Railway_Eng.png"> 
+    
+    </div>  
+</section>  
+    
+<!-------- footer ---------->
+
+<section class="footer">
+        <h4 class="text-box-about">About Us</h4>
+        <p>The Maha Kumbh Mela is the largest religious congregation in India, attended by millions. </p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-linkedin"></i>
+        </div>
+        <p>made with <i class="fa fa-heart-o"></i> vansh singh</p>
+</section>    
+  
+  
+<!----JavaScript ---->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+        navLinks.style.right = "0";
+    }
+
+    function hideMenu() {
+        navLinks.style.right = "-200px";
+    }
+</script> 
+    
+</body>
+</html>    
